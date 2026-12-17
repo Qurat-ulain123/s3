@@ -1,133 +1,126 @@
+<!--
+    Centria Edu - Basics of Web Development
+Modified by: Quratulain
+-->
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Basics of Web Development</title>
-
+    <meta name="author" content="Quratulain">
+    <link rel="icon" href="favicon.ico">
     <link rel="stylesheet" href="style.css">
-    <link rel="icon" href="fav.ico">
+
+    <title>Centria Edu | Basics of Web Development</title>
+
+    <style>
+    </style>
 </head>
 
 <body>
 
     <header>
         <div class="container">
-            <h1>Basics of Web Development</h1>
-            <p class="subtitle">Learning the fundamentals of creating websites</p>
+            <nav>
+                <div class="logo">
+                    centria <span>edu</span>
+                </div>
+
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#topics">Topics</a></li>
+                    <li><a href="#">About</a></li>
+                </ul>
+            </nav>
         </div>
     </header>
 
-    <main class="container">
+    <main>
 
-        <section class="intro">
-            <h2>Welcome to My Website</h2>
+        <section class="hero">
+            <div class="container">
+                <div class="hero-content">
 
-            <p>
-                This website demonstrates the basic concepts of web development
-                using HTML and CSS. It was created as part of the website
-                development assignment.
-            </p>
+                    <span class="label">Basics of Web Development</span>
+
+                    <h1>
+                        Learn how the web works.
+                    </h1>
+
+                    <p>
+                        Start from HTML and CSS and gradually build modern,
+                        responsive and interactive web applications.
+                    </p>
+
+                    <a href="#topics" class="button">
+                        Start learning
+                    </a>
+
+                </div>
+            </div>
         </section>
 
-        <section class="cards">
+        <section class="topics" id="topics">
+            <div class="container">
 
-            <!-- Original-style card -->
-            <div class="card">
-                <h2>HTML</h2>
+                <h2>What we will learn</h2>
 
-                <p>
-                    HTML is used to create the structure and content of a
-                    webpage. It allows us to add headings, paragraphs,
-                    images, links, lists, and other elements.
-                </p>
+                <div class="cards">
 
-                <p>
-                    HTML provides the basic structure that browsers use to
-                    display a webpage.
-                </p>
+                    <article class="card">
+                        <h3>HTML</h3>
+                        <p>
+                            Learn how to structure web pages using semantic HTML.
+                        </p>
+                    </article>
+
+                    <article class="card">
+                        <h3>CSS</h3>
+                        <p>
+                            Learn how to style layouts, colors, typography and
+                            responsive interfaces.
+                        </p>
+                    </article>
+
+                    <article class="card">
+                        <h3>My VSC learning</h3>
+                        <p>
+                            Here is my notes about learning Visual Studio Code and how to use it effectively for web
+                            development.
+                        </p>
+                        <ul>
+                            <li>Git integration</li>
+                            <li>Live Server</li>
+                            <li>GitHub Pages</li>
+                        </ul>
+                    </article>
+
+                    <article class="card">
+                        <h3>My github learning</h3>
+                        <p>
+                            Here is my notes about learning GitHub and how to use it effectively for web development.
+                        </p>
+                        <ol>
+                            <li>Repository Management</li>
+                            <li>GitHub Commit and Push</li>
+                            <li>GitHub Pages</li>
+                        </ol>
+                    </article>
+
+                </div>
             </div>
-
-            <!-- Original-style card -->
-            <div class="card">
-                <h2>CSS</h2>
-
-                <p>
-                    CSS is used to style webpages. It controls colours,
-                    fonts, spacing, layouts, borders, and many other visual
-                    properties.
-                </p>
-
-                <p>
-                    Separating CSS from HTML makes websites easier to manage
-                    and update.
-                </p>
-            </div>
-
-            <!-- New Card 1: Unordered List -->
-            <div class="card">
-                <h2>My Learning</h2>
-
-                <p>
-                    During this assignment, I learned about several tools
-                    and technologies used in web development.
-                </p>
-
-                <ul>
-                    <li>HTML and CSS</li>
-                    <li>Visual Studio Code</li>
-                    <li>Live Server</li>
-                    <li>GitHub Pages</li>
-                </ul>
-            </div>
-
-            <!-- New Card 2: Ordered List -->
-            <div class="card">
-                <h2>My Work Process</h2>
-
-                <p>
-                    I followed these steps to develop, test, and publish
-                    my website.
-                </p>
-
-                <ol>
-                    <li>Create the S3 folder</li>
-                    <li>Separate HTML and CSS files</li>
-                    <li>Test the website using Live Server</li>
-                    <li>Publish the website using GitHub Pages</li>
-                </ol>
-            </div>
-
-        </section>
-
-        <section class="information">
-            <h2>Web Development Tools</h2>
-
-            <p>
-                Modern web development can be done using many different
-                tools. Visual Studio Code provides an environment for
-                writing code, while Live Server makes it easy to test
-                webpages locally.
-            </p>
-
-            <p>
-                GitHub Pages can then be used to publish a website so that
-                it can be accessed through a public web address.
-            </p>
         </section>
 
     </main>
 
     <footer>
         <div class="container">
-            <p><strong>Original Author:</strong> Basics of Web Development</p>
-            <p><strong>Modified by:</strong> Qurat-Ul-Ain</p>
-            <p>&copy; 2026 Web Development Assignment</p>
+            <p>&copy; Quratulain 2026 Centria Edu</p>
         </div>
     </footer>
 
 </body>
-</html>
 
+</html>
